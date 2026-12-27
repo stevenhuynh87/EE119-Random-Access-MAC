@@ -54,13 +54,15 @@ run_all.py             one command to regenerate all results
 
 ## Modules and owners
 
-| Part | Modules | Owner |
-|---|---|---|
-| Simulation core, metrics, ALOHA, validation | `core`, `metrics`, `theory`, `aloha`, `validation` | Quân |
-| 1-persistent CSMA, CSMA/CD, comparison figures | `_csma`, `csma_1p`, `csma_cd`, `report_main` | Lan |
-| 802.11 DCF, CWmin/CWmax sweep | `dcf`, `dcf_experiment` | Duy |
-| Bianchi model, hidden terminal, RTS/CTS | `bianchi`, `hidden_terminal`, `extensions` | Đăng |
-| Integration, run_all.py, README, documentation | `run_all.py`, `README.md`, `docs/` | Chi |
+| Task | Part | Modules | Owner |
+|---|---|---|---|
+| 1 | Simulation core, metrics, ALOHA, validation | `core`, `metrics`, `theory`, `aloha`, `validation` | Đặng Trịnh Trung Quân |
+| 2 | 1-persistent CSMA, CSMA/CD | `_csma`, `csma_1p`, `csma_cd` | Phạm Thị Mai Lan |
+| 3 | 802.11 DCF, CWmin/CWmax sweep | `dcf`, `dcf_experiment` | Trần Anh Duy |
+| 4 | Bianchi model, hidden terminal, RTS/CTS | `bianchi`, `hidden_terminal`, `extensions` | Nguyễn Bá Đăng |
+| 5 | Integration, comparison figures, Jain table, README | `run_all.py`, `report_main`, `README.md` | Bạch Lan Chi |
+
+Presenters: Đặng Trịnh Trung Quân, Trần Anh Duy, Nguyễn Bá Đăng. Slides and project description: Phạm Thị Mai Lan, Bạch Lan Chi.
 
 ## Definitions
 
