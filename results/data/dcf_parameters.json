@@ -1,0 +1,65 @@
+{
+  "slot_us": 20.0,
+  "sifs_slots": 1,
+  "difs_slots": 3,
+  "frame_slots": 50,
+  "ack_slots": 10,
+  "success_slots": 64,
+  "collision_slots": 53,
+  "duration_frame_times": 20000,
+  "physical_slots": 1000000,
+  "cw_convention": "cardinality",
+  "traffic": "saturation",
+  "retry_limit": null,
+  "throughput_unit": "frames/frame_time",
+  "delay_unit": "frame_time",
+  "rts_cts": false,
+  "cw_min": 32,
+  "cw_max": 1024,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "station_list": [
+    2,
+    5,
+    10,
+    20,
+    50,
+    100
+  ],
+  "cw_pairs": [
+    [
+      16,
+      256
+    ],
+    [
+      16,
+      1024
+    ],
+    [
+      32,
+      256
+    ],
+    [
+      32,
+      1024
+    ],
+    [
+      64,
+      256
+    ],
+    [
+      64,
+      1024
+    ]
+  ]
+}
