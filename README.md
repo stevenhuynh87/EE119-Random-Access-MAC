@@ -2,7 +2,12 @@
 
 - **Course:** EE119IU Telecommunication Networks – Mini Project, Topic 6
 - **Instructor:** Huynh Vo Trung Dung, Ph.D. · International University, VNU-HCMC
-- **Team:** Quân · Lan · Duy · Đăng · Chi
+- **Team 06:**
+  - Đặng Trịnh Trung Quân – EEEEIU23020
+  - Nguyễn Bá Đăng – EEEEIU23003
+  - Bạch Lan Chi – EEEEIU23026
+  - Trần Anh Duy – EEEEIU23007
+  - Phạm Thị Mai Lan – EEEEIU22072
 
 How do many devices share one channel without a central controller, and why does Wi-Fi slow down in a crowded room? This repository simulates five random-access MAC protocols in Python (pure ALOHA, slotted ALOHA, 1-persistent CSMA, CSMA/CD with binary exponential backoff, and 802.11 DCF) and measures throughput, collision probability, access delay and fairness. Extensions: Bianchi's analytical model, hidden terminals with RTS/CTS, and the effect of CWmin/CWmax.
 
